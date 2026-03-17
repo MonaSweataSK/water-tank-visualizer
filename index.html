@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Water Tank Visualizer | Trapping Rain Water</title>
+    <meta name="description" content="A premium interactive visualizer for the Trapping Rain Water algorithm problem.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="glass-container">
+        <header>
+            <h1>Water Tank Visualizer</h1>
+        </header>
+
+        <main>
+            <section class="controls">
+                <div class="input-group">
+                    <label for="heightInput">Enter Heights (comma separated):</label>
+                    <input type="text" id="heightInput" value="3, 0, 2, 0, 4" placeholder="e.g., 3, 0, 2, 0, 4">
+                    <button id="visualizeBtn" class="primary-btn">Visualize</button>
+                </div>
+            </section>
+
+            <section class="visualizer-area">
+                <div class="svg-wrapper">
+                    <svg id="svgCanvas"></svg>
+                </div>
+                <div id="result" class="stats-card">
+                    <span class="label">Total Trapped Water:</span>
+                    <span id="waterValue" class="value">0</span>
+                    <span class="unit">Units</span>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
